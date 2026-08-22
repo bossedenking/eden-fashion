@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block title %}Shop | EDEN FASHION{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+
+    <p class="eyebrow">EDEN FASHION</p>
+
+    <h1>Our <span>Collection</span></h1>
+
+    <p>
+        Discover your next favorite pair.
+    </p>
+
+</section>
+
+
+<section class="shop-section">
+
+    <div class="product-grid">
+
+        <div class="product-card">
+
+            <div class="product-image">
+                👟
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">SNEAKERS</p>
+
+                <h3>Classic Street Sneaker</h3>
+
+                <p class="product-description">
+                    Modern everyday sneaker with a clean,
+                    stylish design.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>$75.00</strong>
+
+                    <a href="{{ url_for('product') }}"
+                       class="small-btn">
+                        View
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+                👞
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">FORMAL</p>
+
+                <h3>Classic Leather Shoe</h3>
+
+                <p class="product-description">
+                    Elegant footwear for formal occasions.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>$90.00</strong>
+
+                    <a href="{{ url_for('product') }}"
+                       class="small-btn">
+                        View
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card">
+
+            <div class="product-image">
+                👠
+            </div>
+
+            <div class="product-info">
+
+                <p class="product-category">WOMEN</p>
+
+                <h3>Elegant Fashion Heel</h3>
+
+                <p class="product-description">
+                    A stylish heel designed to elevate your look.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>$85.00</strong>
+
+                    <a href="{{ url_for('product') }}"
+                       class="small-btn">
+                        View
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

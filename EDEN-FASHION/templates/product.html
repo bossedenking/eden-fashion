@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Product | EDEN FASHION{% endblock %}
+
+{% block content %}
+
+<section class="product-page">
+
+    <div class="product-large-image">
+        👟
+    </div>
+
+    <div class="product-details">
+
+        <p class="eyebrow">EDEN FASHION COLLECTION</p>
+
+        <h1>Classic Street Sneaker</h1>
+
+        <div class="price">$75.00</div>
+
+        <p class="product-description-large">
+            A stylish and comfortable sneaker designed for
+            everyday wear. Perfect for casual outfits,
+            shopping, travelling and everyday adventures.
+        </p>
+
+        <div class="product-option">
+
+            <label for="size">Choose Size</label>
+
+            <select id="size">
+                <option value="">Select size</option>
+                <option>36</option>
+                <option>37</option>
+                <option>38</option>
+                <option>39</option>
+                <option>40</option>
+                <option>41</option>
+                <option>42</option>
+                <option>43</option>
+                <option>44</option>
+            </select>
+
+        </div>
+
+        <a href="{{ url_for('booking') }}"
+           class="btn primary-btn">
+            BOOK THIS SHOE
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
